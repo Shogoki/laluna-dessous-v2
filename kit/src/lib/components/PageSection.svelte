@@ -1,4 +1,5 @@
 <script>
+  import { normalizeHtml } from "#lib/html.ts";
   export let page;
   export let light = false;
   export let showDate = false;
@@ -16,9 +17,9 @@
           {#if showDate}
             <h6>{formattedDate}</h6>
           {/if}
-          <p class="lead">
-            {@html page?.content.rendered}
-          </p>
+          <div class="lead mb-3">
+            {@html normalizeHtml(page?.content.rendered)}
+          </div>
         </div>
       </div>
     </div>

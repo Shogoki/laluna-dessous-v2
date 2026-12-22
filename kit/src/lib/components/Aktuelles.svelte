@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { normalizeHtml } from '#lib/html.ts';
 	import PageSection from './PageSection.svelte';
 
 	export let page;
@@ -9,9 +10,9 @@
 	<div class="row">
 		<div class="col-lg-8 mx-auto">
 			<h2>{@html post.title.rendered}</h2>
-			<p class="lead">
-				{@html post.content.rendered}
-			</p>
+			<div class="lead mb-3">
+				{@html normalizeHtml(post.content.rendered)}
+			</div>
 		</div>
 	</div>
 	<a href="/aktuelles">weitere Beiträge</a>
