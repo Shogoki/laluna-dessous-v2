@@ -1,8 +1,8 @@
 <script>
-  import PageSection from "$lib/components/PageSection.svelte";
-  import AboutUs from "$lib/components/AboutUs.svelte";
-  import Aktuelles from "$lib/components/Aktuelles.svelte";
-  import Carousel from "$lib/components/Carousel.svelte";
+  import PageSection from "#lib/components/PageSection.svelte";
+  import AboutUs from "#lib/components/AboutUs.svelte";
+  import Aktuelles from "#lib/components/Aktuelles.svelte";
+  import Carousel from "#lib/components/Carousel.svelte";
   export let data;
 </script>
 

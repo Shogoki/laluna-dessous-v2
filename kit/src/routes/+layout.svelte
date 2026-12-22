@@ -1,7 +1,7 @@
 <script>
-  import Footer from "$lib/components/Footer.svelte";
-  import Nav from "$lib/components/Nav.svelte";
-  import Header from "$lib/components/Header.svelte";
+  import Footer from "#lib/components/Footer.svelte";
+  import Nav from "#lib/components/Nav.svelte";
+  import Header from "#lib/components/Header.svelte";
   export let data;
 </script>
 
