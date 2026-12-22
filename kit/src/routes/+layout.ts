@@ -1,4 +1,4 @@
-import { WordpressAPI } from '$lib/api/wordpress';
+import { WordpressAPI } from '#lib/api/wordpress.ts';
 
 export async function load({ params}) {
     const api = new WordpressAPI(fetch);

@@ -1,4 +1,4 @@
-	import { WordpressAPI } from '$lib/api/wordpress';
+	import { WordpressAPI } from '#lib/api/wordpress.ts';
 
 	// async function getLatestPost() {
 	// 	const posts = await getPosts(1);

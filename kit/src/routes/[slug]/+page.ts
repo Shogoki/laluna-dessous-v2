@@ -1,4 +1,4 @@
-import { WordpressAPI } from '$lib/api/wordpress';
+import { WordpressAPI } from '#lib/api/wordpress.ts';
 /** @type {import('./$types').PageLoad} */
 
 export async function load({ params }) {
